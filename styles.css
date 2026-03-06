@@ -1,0 +1,24 @@
+.nav-btn {
+    color: white;
+    background-color: #ff7192;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 12px 22px;
+    border: 1px solid white;
+}
+
+#header {
+    background-color: #ff7192;
+    padding-top: 10px;
+}
+
+.app-btn {
+      border: 1px solid white;
+    border-radius: 5px;
+    padding: 10px 35px;
+    text-decoration: none;
+    color: #ff7192;
+    font-weight: bold;
+    font-size: 18px;
+    background-color: white;
+}
